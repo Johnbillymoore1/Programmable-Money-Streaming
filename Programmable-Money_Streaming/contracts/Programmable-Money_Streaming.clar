@@ -208,7 +208,6 @@
     )
   )
 )
-
 ;; Get total number of streams created
 (define-read-only (get-next-stream-id)
   (var-get next-stream-id)
