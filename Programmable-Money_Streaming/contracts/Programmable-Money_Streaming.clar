@@ -179,7 +179,6 @@
     (ok true)
   )
 )
-
 ;; Batch update multiple streams (helper function)
 (define-public (batch-update (blocks-to-advance uint))
   (begin
