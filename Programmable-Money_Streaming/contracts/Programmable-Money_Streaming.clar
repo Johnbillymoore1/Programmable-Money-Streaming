@@ -144,7 +144,6 @@
     (ok amount)
   )
 )
-
 ;; Cancel stream and return remaining funds to sender
 (define-public (cancel-stream (stream-id uint))
   (let (
