@@ -249,7 +249,6 @@
     )
   )
 )
-
 ;; Get remaining blocks until stream completion
 (define-read-only (get-remaining-blocks (stream-id uint))
   (let (
